@@ -13,7 +13,7 @@ Output: [
   "Level": "informational",
   "Title": "PwSh Engine Started",
   "RecordID": 1,
-  "Details": "HostApplication: powershell.exe",
+  "Details": "HostApplication: powershell.exe -NoProfile",
   "_Event": {
    "System": {
     "Provider": {
@@ -41,8 +41,8 @@ Output: [
     "Security": {}
    },
    "EventData": {
-    "Data": "\tProviderName=Registry\r\n\tNewProviderState=Started\r\n\r\n\tSequenceNumber=1\r\n\r\n\tHostName=ConsoleHost\r\n\tHostVersion=5.1.20348.558\r\n\tHostId=1cfcf98e-3a81-443f-91bf-cdc325c0ed3d\r\n\tHostApplication=powershell.exe\r\n\tEngineVersion=\r\n\tRunspaceId=\r\n\tPipelineId=\r\n\tCommandName=\r\n\tCommandType=\r\n\tScriptName=\r\n\tCommandPath=\r\n\tCommandLine=",
-    "HostApplication": "powershell.exe"
+    "Data": "\tProviderName=Registry\r\n\tNewProviderState=Started\r\n\r\n\tSequenceNumber=1\r\n\r\n\tHostName=ConsoleHost\r\n\tHostVersion=5.1.20348.558\r\n\tHostId=1cfcf98e-3a81-443f-91bf-cdc325c0ed3d\r\n\tHostApplication=powershell.exe -NoProfile\r\n\tEngineVersion=\r\n\tRunspaceId=\r\n\tPipelineId=\r\n\tCommandName=\r\n\tCommandType=\r\n\tScriptName=\r\n\tCommandPath=\r\n\tCommandLine=",
+    "HostApplication": "powershell.exe -NoProfile"
    },
    "Message": null
   },

@@ -220,7 +220,7 @@ FieldMappings:
   ContextInfo: "x=>x.EventData.ContextInfo"
   CountOfCredentialsReturned: "x=>x.EventData.CountOfCredentialsReturned"
   CurrentDirectory: "x=>x.EventData.CurrentDirectory"
-  Data: "x=>serialize(item=x.EventData)"
+  Data: "x=>x.EventData.Data"
   Description: "x=>x.EventData.Description"
   DestAddress: "x=>x.EventData.DestAddress"
   DestPort: "x=>x.EventData.DestPort"

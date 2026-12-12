@@ -173,6 +173,7 @@ FieldMappings:
   # the JSON encoding of the entire event.
   Event: x=>str(str=x.Data)
 
+  Attributes: "x=>x.EventData.Attributes"
   AccessList: "x=>x.EventData.AccessList"
   AccessMask: "x=>x.EventData.AccessMask"
   AccessReason: "x=>x.EventData.AccessReason"
@@ -203,6 +204,8 @@ FieldMappings:
   CategoryId: "x=>x.EventData.CategoryId"
   CategoryName: "x=>x.EventData.`Category Name`"
   CertThumbprint: "x=>x.EventData.CertThumbprint"
+  CertIssuerName: "x=>x.EventData.CertIssuerName"
+  CertSerialNumber: "x=>x.EventData.CertSerialNumber"
   Channel: "x=>x.System.Channel"
   ClassName: "x=>x.EventData.ClassName"
   ClientAddress: "x=>x.EventData.ClientAddress"
@@ -339,6 +342,7 @@ FieldMappings:
   OldTargetUserName: "x=>x.EventData.OldTargetUserName"
   OldUacValue: "x=>x.EventData.OldUacValue"
   OldValue: "x=>x.EventData.OldValue"
+  Old_Value: "x=>x.EventData.OldValue"
   Operation: "x=>x.EventData.Operation"
   OperationType: "x=>x.EventData.OperationType"
   Origin: "x=>x.EventData.Origin"

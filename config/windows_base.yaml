@@ -1320,7 +1320,7 @@ QueryTemplate: |
           dict(System=System - SystemMask,
                EventData=X.EventData || X.UserData,
                Message=X.Message) AS _Event,
-          X._Match || X._Correlations AS _Match, *
+          if(condition=X._Match.search_results, then=X._Match, else=X._Correlations) AS _Match, *
     FROM sigma(
       rules=split(string=SigmaRules, sep="\n---+\r?\n"),
       log_sources= LogSources, debug=Debug,

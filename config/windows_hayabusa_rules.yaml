@@ -78,6 +78,10 @@ Preamble: |
       description: How often to flush the NTFS cache. (Default is never).
       default: "1000000"
 
+    - name: Debug
+      type: bool
+      description: Enable for debug output
+
   imports:
     - Windows.Sigma.Base
 
@@ -91,7 +95,7 @@ QueryTemplate: |
        FROM Artifact.Windows.Sigma.Base(
           ROOT=ROOT, RuleLevel=RuleLevel, RuleStatus=RuleStatus,
           RuleTitleFilter=RuleTitleFilter, RuleExclusions=RuleExclusions,
-          DateAfter=DateAfter, DateBefore=DateBefore,
+          DateAfter=DateAfter, DateBefore=DateBefore, Debug=Debug,
           SigmaRules=Rules, NTFS_CACHE_TIME=NTFS_CACHE_TIME)
 
 # Many rules are broken and have bad field mappings. The following

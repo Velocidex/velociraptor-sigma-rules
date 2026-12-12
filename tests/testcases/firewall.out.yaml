@@ -17,7 +17,7 @@ Output: [
   "Details": {
    "RuleId": "{D7B81251-9069-467C-A54A-3AD41CE559FC}",
    "RuleName": "b380f8ff-020d-464a-ad92-63d548cfc877",
-   "ModifyingUser": "S-1-5-18",
+   "ModifyingUser": "S-1-5-19",
    "ModifyingApplication": "C:\\Windows\\SystemTemp\\chrome_Unpacker_BeginUnzipping4360_1830454617\\CR_8BAC2.tmp\\setup.exe"
   },
   "_Event": {
@@ -51,7 +51,7 @@ Output: [
    "EventData": {
     "RuleId": "{D7B81251-9069-467C-A54A-3AD41CE559FC}",
     "RuleName": "b380f8ff-020d-464a-ad92-63d548cfc877",
-    "ModifyingUser": "S-1-5-18",
+    "ModifyingUser": "S-1-5-19",
     "ModifyingApplication": "C:\\Windows\\SystemTemp\\chrome_Unpacker_BeginUnzipping4360_1830454617\\CR_8BAC2.tmp\\setup.exe"
    },
    "Message": null

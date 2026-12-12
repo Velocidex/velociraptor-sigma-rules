@@ -9,6 +9,14 @@ Preamble: |
     Windows.Sigma.ETWBase. It is used to acquire a dataset for the
     `SigmaStudio` notebook.
 
+  required_permissions:
+  - IMPERSONATION
+  - SERVER_ADMIN
+  - MACHINE_STATE
+  - EXECVE
+  - FILESYSTEM_READ
+  - FILESYSTEM_WRITE
+
   type: CLIENT_EVENT
   parameters:
     - name: LogSourceFilter

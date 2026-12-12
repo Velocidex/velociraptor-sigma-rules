@@ -17,6 +17,13 @@ Preamble: |
 
   type: CLIENT
 
+  required_permissions:
+  - SERVER_ADMIN
+  - MACHINE_STATE
+  - EXECVE
+  - FILESYSTEM_READ
+  - FILESYSTEM_WRITE
+
   parameters:
     - name: Debug
       type: bool

@@ -56,6 +56,14 @@ Preamble: |
       default: .
       description: Use this to filter only some rules to match
 
+  implied_permissions:
+  - SERVER_ADMIN
+  - MACHINE_STATE
+  - EXECVE
+  - FILESYSTEM_READ
+  - FILESYSTEM_WRITE
+
+
 ExportTemplate: |
   export: |
     LET X = scope()

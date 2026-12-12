@@ -20,6 +20,13 @@ Preamble: |
    - name: SigmaRules
      description: Sigma Rules to test
 
+  required_permissions:
+  - SERVER_ADMIN
+  - MACHINE_STATE
+  - EXECVE
+  - FILESYSTEM_READ
+  - FILESYSTEM_WRITE
+
   imports:
     - MacOS.Sigma.BaseVQL
 

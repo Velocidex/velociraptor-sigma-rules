@@ -4,3 +4,6 @@
 [submodule "rules/sigma"]
 	path = rules/sigma
 	url = https://github.com/SigmaHQ/sigma.git
+[submodule "docs/themes/hugo-book"]
+	path = docs/themes/hugo-book
+	url = https://github.com/alex-shpak/hugo-book.git

@@ -13,6 +13,10 @@
    "Error": "Missing Source: '*/windows/*'"
   },
   {
+   "Path": "hayabusa/hayabusa/builtin/SMBServer_Security/SMBServer_551_Info_SessionAuthFailure.yml",
+   "Error": "Missing Source: '*/windows/smbserver-security'"
+  },
+  {
    "Path": "hayabusa/hayabusa/builtin/Security/LogonLogoff/Logon/Sec_4624_Med_Logon-Type9-NewInteractive_PossibleTokenImpersonation.yml",
    "Error": "Invalid modifier fieldref"
   },
@@ -89,124 +93,76 @@
    "Error": "Invalid modifier fieldref"
   },
   {
-   "Path": "hayabusa/sigma/builtin/emerging-threats/2026/Exploits/CVE-2026-54121/win_security_adcs_certighost_cdc_chase_request.yml",
-   "Error": "Invalid modifier expand"
+   "Path": "hayabusa/sigma/builtin/emerging-threats/2014/TA/Turla/proc_creation_win_apt_turla_comrat_may20.yml",
+   "Error": "Invalid modifier i"
   },
   {
-   "Path": "hayabusa/sigma/builtin/emerging-threats/2026/Exploits/CVE-2026-54121/win_security_adcs_certighost_cdc_chase_request.yml",
-   "Error": "Invalid modifier expand"
+   "Path": "hayabusa/sigma/builtin/emerging-threats/2014/TA/Turla/proc_creation_win_apt_turla_comrat_may20.yml",
+   "Error": "Invalid modifier i"
   },
   {
-   "Path": "hayabusa/sigma/builtin/emerging-threats/2026/Exploits/CVE-2026-54121/win_security_adcs_certighost_cert_issued_via_chase.yml",
-   "Error": "Invalid modifier expand"
+   "Path": "hayabusa/sigma/builtin/emerging-threats/2019/Malware/Dtrack-RAT/proc_creation_win_malware_dtrack.yml",
+   "Error": "Invalid modifier i"
   },
   {
-   "Path": "hayabusa/sigma/builtin/emerging-threats/2026/Exploits/CVE-2026-54121/win_security_adcs_certighost_cert_issued_via_chase.yml",
-   "Error": "Invalid modifier expand"
+   "Path": "hayabusa/sigma/builtin/emerging-threats/2019/Malware/Dtrack-RAT/proc_creation_win_malware_dtrack.yml",
+   "Error": "Invalid modifier i"
   },
   {
-   "Path": "hayabusa/sigma/builtin/placeholder/network_connection/net_connection_win_certsvc_outbound_smb_ldap.yml",
-   "Error": "Invalid modifier expand"
+   "Path": "hayabusa/sigma/builtin/emerging-threats/2019/Malware/Snatch/proc_creation_win_malware_snatch_ransomware.yml",
+   "Error": "Invalid modifier i"
   },
   {
-   "Path": "hayabusa/sigma/builtin/placeholder/network_connection/net_connection_win_certsvc_outbound_smb_ldap.yml",
-   "Error": "Invalid modifier expand"
+   "Path": "hayabusa/sigma/builtin/emerging-threats/2019/Malware/Snatch/proc_creation_win_malware_snatch_ransomware.yml",
+   "Error": "Invalid modifier i"
   },
   {
-   "Path": "hayabusa/sigma/builtin/placeholder/network_connection/net_connection_win_susp_rdp_from_domain_controller.yml",
-   "Error": "Invalid modifier expand"
+   "Path": "hayabusa/sigma/builtin/emerging-threats/2021/Malware/Devil-Bait/proc_creation_win_malware_devil_bait_output_redirect.yml",
+   "Error": "Invalid modifier i"
   },
   {
-   "Path": "hayabusa/sigma/builtin/placeholder/network_connection/net_connection_win_susp_rdp_from_domain_controller.yml",
-   "Error": "Invalid modifier expand"
+   "Path": "hayabusa/sigma/builtin/emerging-threats/2021/Malware/Devil-Bait/proc_creation_win_malware_devil_bait_output_redirect.yml",
+   "Error": "Invalid modifier i"
   },
   {
-   "Path": "hayabusa/sigma/builtin/placeholder/process_creation/proc_creation_win_userdomain_variable_enumeration.yml",
-   "Error": "Invalid modifier expand"
+   "Path": "hayabusa/sigma/builtin/emerging-threats/2023/TA/Mint-Sandstorm/proc_creation_win_apt_mint_sandstorm_aspera_faspex_susp_child_process.yml",
+   "Error": "Invalid modifier i"
   },
   {
-   "Path": "hayabusa/sigma/builtin/placeholder/process_creation/proc_creation_win_userdomain_variable_enumeration.yml",
-   "Error": "Invalid modifier expand"
+   "Path": "hayabusa/sigma/builtin/emerging-threats/2023/TA/Mint-Sandstorm/proc_creation_win_apt_mint_sandstorm_aspera_faspex_susp_child_process.yml",
+   "Error": "Invalid modifier i"
   },
   {
-   "Path": "hayabusa/sigma/builtin/placeholder/security/win_security_admin_logon.yml",
-   "Error": "Invalid modifier expand"
+   "Path": "hayabusa/sigma/builtin/emerging-threats/2023/TA/Mint-Sandstorm/proc_creation_win_apt_mint_sandstorm_manage_engine_susp_child_process.yml",
+   "Error": "Invalid modifier i"
   },
   {
-   "Path": "hayabusa/sigma/builtin/placeholder/security/win_security_admin_logon.yml",
-   "Error": "Invalid modifier expand"
+   "Path": "hayabusa/sigma/builtin/emerging-threats/2023/TA/Mint-Sandstorm/proc_creation_win_apt_mint_sandstorm_manage_engine_susp_child_process.yml",
+   "Error": "Invalid modifier i"
   },
   {
-   "Path": "hayabusa/sigma/builtin/placeholder/security/win_security_dc_machine_account_logon_non_dc_ip.yml",
-   "Error": "Invalid modifier expand"
+   "Path": "hayabusa/sigma/builtin/emerging-threats/2025/Exploits/CVE-2025-10035/proc_creation_win_exploit_cve_2025_10035.yml",
+   "Error": "Invalid modifier i"
   },
   {
-   "Path": "hayabusa/sigma/builtin/placeholder/security/win_security_dc_machine_account_logon_non_dc_ip.yml",
-   "Error": "Invalid modifier expand"
+   "Path": "hayabusa/sigma/builtin/emerging-threats/2025/Exploits/CVE-2025-10035/proc_creation_win_exploit_cve_2025_10035.yml",
+   "Error": "Invalid modifier i"
   },
   {
-   "Path": "hayabusa/sigma/builtin/placeholder/security/win_security_dc_machine_account_tgs_non_dc_ip.yml",
-   "Error": "Invalid modifier expand"
+   "Path": "hayabusa/sigma/builtin/powershell/powershell_script/posh_ps_sensitive_file_discovery.yml",
+   "Error": "Invalid modifier i"
   },
   {
-   "Path": "hayabusa/sigma/builtin/placeholder/security/win_security_dc_machine_account_tgs_non_dc_ip.yml",
-   "Error": "Invalid modifier expand"
+   "Path": "hayabusa/sigma/builtin/powershell/powershell_script/posh_ps_sensitive_file_discovery.yml",
+   "Error": "Invalid modifier i"
   },
   {
-   "Path": "hayabusa/sigma/builtin/placeholder/security/win_security_dc_machine_accoutn_tgt_non_dc_ip.yml",
-   "Error": "Invalid modifier expand"
+   "Path": "hayabusa/sigma/builtin/process_creation/proc_creation_win_reg_dumping_sensitive_hives.yml",
+   "Error": "Invalid modifier i"
   },
   {
-   "Path": "hayabusa/sigma/builtin/placeholder/security/win_security_dc_machine_accoutn_tgt_non_dc_ip.yml",
-   "Error": "Invalid modifier expand"
-  },
-  {
-   "Path": "hayabusa/sigma/builtin/placeholder/security/win_security_exploit_cve_2020_1472.yml",
-   "Error": "Invalid modifier expand"
-  },
-  {
-   "Path": "hayabusa/sigma/builtin/placeholder/security/win_security_exploit_cve_2020_1472.yml",
-   "Error": "Invalid modifier expand"
-  },
-  {
-   "Path": "hayabusa/sigma/builtin/placeholder/security/win_security_modification_of_msds_dmsa_link_attribute.yml",
-   "Error": "Invalid modifier expand"
-  },
-  {
-   "Path": "hayabusa/sigma/builtin/placeholder/security/win_security_modification_of_msds_dmsa_link_attribute.yml",
-   "Error": "Invalid modifier expand"
-  },
-  {
-   "Path": "hayabusa/sigma/builtin/placeholder/security/win_security_msds_dmsa_object_creation.yml",
-   "Error": "Invalid modifier expand"
-  },
-  {
-   "Path": "hayabusa/sigma/builtin/placeholder/security/win_security_msds_dmsa_object_creation.yml",
-   "Error": "Invalid modifier expand"
-  },
-  {
-   "Path": "hayabusa/sigma/builtin/placeholder/security/win_security_potential_pass_the_hash.yml",
-   "Error": "Invalid modifier expand"
-  },
-  {
-   "Path": "hayabusa/sigma/builtin/placeholder/security/win_security_potential_pass_the_hash.yml",
-   "Error": "Invalid modifier expand"
-  },
-  {
-   "Path": "hayabusa/sigma/builtin/placeholder/security/win_security_remote_registry_management_via_reg.yml",
-   "Error": "Invalid modifier expand"
-  },
-  {
-   "Path": "hayabusa/sigma/builtin/placeholder/security/win_security_remote_registry_management_via_reg.yml",
-   "Error": "Invalid modifier expand"
-  },
-  {
-   "Path": "hayabusa/sigma/builtin/placeholder/security/win_security_susp_interactive_logons.yml",
-   "Error": "Invalid modifier expand"
-  },
-  {
-   "Path": "hayabusa/sigma/builtin/placeholder/security/win_security_susp_interactive_logons.yml",
-   "Error": "Invalid modifier expand"
+   "Path": "hayabusa/sigma/builtin/process_creation/proc_creation_win_reg_dumping_sensitive_hives.yml",
+   "Error": "Invalid modifier i"
   },
   {
    "Path": "hayabusa/sigma/builtin/process_creation/proc_creation_win_susp_copy_system_dir.yml",
@@ -214,6 +170,30 @@
   },
   {
    "Path": "hayabusa/sigma/builtin/process_creation/proc_creation_win_susp_copy_system_dir.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
+   "Path": "hayabusa/sigma/builtin/process_creation/proc_creation_win_susp_data_exfiltration_via_cli.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
+   "Path": "hayabusa/sigma/builtin/process_creation/proc_creation_win_susp_data_exfiltration_via_cli.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
+   "Path": "hayabusa/sigma/builtin/process_creation/proc_creation_win_susp_network_command.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
+   "Path": "hayabusa/sigma/builtin/process_creation/proc_creation_win_susp_network_command.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
+   "Path": "hayabusa/sigma/builtin/process_creation/proc_creation_win_susp_system_user_anomaly.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
+   "Path": "hayabusa/sigma/builtin/process_creation/proc_creation_win_susp_system_user_anomaly.yml",
    "Error": "Invalid modifier i"
   },
   {
@@ -309,12 +289,76 @@
    "Error": "Missing Source: '*/windows/*'"
   },
   {
+   "Path": "hayabusa/sigma/sysmon/emerging-threats/2014/TA/Turla/proc_creation_win_apt_turla_comrat_may20.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
+   "Path": "hayabusa/sigma/sysmon/emerging-threats/2014/TA/Turla/proc_creation_win_apt_turla_comrat_may20.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
+   "Path": "hayabusa/sigma/sysmon/emerging-threats/2019/Malware/Dtrack-RAT/proc_creation_win_malware_dtrack.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
+   "Path": "hayabusa/sigma/sysmon/emerging-threats/2019/Malware/Dtrack-RAT/proc_creation_win_malware_dtrack.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
+   "Path": "hayabusa/sigma/sysmon/emerging-threats/2019/Malware/Snatch/proc_creation_win_malware_snatch_ransomware.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
+   "Path": "hayabusa/sigma/sysmon/emerging-threats/2019/Malware/Snatch/proc_creation_win_malware_snatch_ransomware.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
+   "Path": "hayabusa/sigma/sysmon/emerging-threats/2021/Malware/Devil-Bait/proc_creation_win_malware_devil_bait_output_redirect.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
+   "Path": "hayabusa/sigma/sysmon/emerging-threats/2021/Malware/Devil-Bait/proc_creation_win_malware_devil_bait_output_redirect.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
+   "Path": "hayabusa/sigma/sysmon/emerging-threats/2023/TA/Mint-Sandstorm/proc_creation_win_apt_mint_sandstorm_aspera_faspex_susp_child_process.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
+   "Path": "hayabusa/sigma/sysmon/emerging-threats/2023/TA/Mint-Sandstorm/proc_creation_win_apt_mint_sandstorm_aspera_faspex_susp_child_process.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
+   "Path": "hayabusa/sigma/sysmon/emerging-threats/2023/TA/Mint-Sandstorm/proc_creation_win_apt_mint_sandstorm_manage_engine_susp_child_process.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
+   "Path": "hayabusa/sigma/sysmon/emerging-threats/2023/TA/Mint-Sandstorm/proc_creation_win_apt_mint_sandstorm_manage_engine_susp_child_process.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
+   "Path": "hayabusa/sigma/sysmon/emerging-threats/2025/Exploits/CVE-2025-10035/proc_creation_win_exploit_cve_2025_10035.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
+   "Path": "hayabusa/sigma/sysmon/emerging-threats/2025/Exploits/CVE-2025-10035/proc_creation_win_exploit_cve_2025_10035.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
    "Path": "hayabusa/sigma/sysmon/file/file_delete/file_delete_win_delete_own_image.yml",
    "Error": "Invalid modifier fieldref"
   },
   {
    "Path": "hayabusa/sigma/sysmon/file/file_delete/file_delete_win_delete_own_image.yml",
    "Error": "Invalid modifier fieldref"
+  },
+  {
+   "Path": "hayabusa/sigma/sysmon/file/file_event/file_event_win_susp_double_extension.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
+   "Path": "hayabusa/sigma/sysmon/file/file_event/file_event_win_susp_double_extension.yml",
+   "Error": "Invalid modifier i"
   },
   {
    "Path": "hayabusa/sigma/sysmon/file/file_event/file_event_win_susp_registry_hive_file_creation.yml",
@@ -325,36 +369,12 @@
    "Error": "Invalid modifier i"
   },
   {
-   "Path": "hayabusa/sigma/sysmon/placeholder/dns_query/dns_query_win_wscript_cscript_resolution.yml",
-   "Error": "Invalid modifier expand"
+   "Path": "hayabusa/sigma/sysmon/process_creation/proc_creation_win_reg_dumping_sensitive_hives.yml",
+   "Error": "Invalid modifier i"
   },
   {
-   "Path": "hayabusa/sigma/sysmon/placeholder/dns_query/dns_query_win_wscript_cscript_resolution.yml",
-   "Error": "Invalid modifier expand"
-  },
-  {
-   "Path": "hayabusa/sigma/sysmon/placeholder/network_connection/net_connection_win_certsvc_outbound_smb_ldap.yml",
-   "Error": "Invalid modifier expand"
-  },
-  {
-   "Path": "hayabusa/sigma/sysmon/placeholder/network_connection/net_connection_win_certsvc_outbound_smb_ldap.yml",
-   "Error": "Invalid modifier expand"
-  },
-  {
-   "Path": "hayabusa/sigma/sysmon/placeholder/network_connection/net_connection_win_susp_rdp_from_domain_controller.yml",
-   "Error": "Invalid modifier expand"
-  },
-  {
-   "Path": "hayabusa/sigma/sysmon/placeholder/network_connection/net_connection_win_susp_rdp_from_domain_controller.yml",
-   "Error": "Invalid modifier expand"
-  },
-  {
-   "Path": "hayabusa/sigma/sysmon/placeholder/process_creation/proc_creation_win_userdomain_variable_enumeration.yml",
-   "Error": "Invalid modifier expand"
-  },
-  {
-   "Path": "hayabusa/sigma/sysmon/placeholder/process_creation/proc_creation_win_userdomain_variable_enumeration.yml",
-   "Error": "Invalid modifier expand"
+   "Path": "hayabusa/sigma/sysmon/process_creation/proc_creation_win_reg_dumping_sensitive_hives.yml",
+   "Error": "Invalid modifier i"
   },
   {
    "Path": "hayabusa/sigma/sysmon/process_creation/proc_creation_win_susp_copy_system_dir.yml",
@@ -362,6 +382,30 @@
   },
   {
    "Path": "hayabusa/sigma/sysmon/process_creation/proc_creation_win_susp_copy_system_dir.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
+   "Path": "hayabusa/sigma/sysmon/process_creation/proc_creation_win_susp_data_exfiltration_via_cli.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
+   "Path": "hayabusa/sigma/sysmon/process_creation/proc_creation_win_susp_data_exfiltration_via_cli.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
+   "Path": "hayabusa/sigma/sysmon/process_creation/proc_creation_win_susp_network_command.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
+   "Path": "hayabusa/sigma/sysmon/process_creation/proc_creation_win_susp_network_command.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
+   "Path": "hayabusa/sigma/sysmon/process_creation/proc_creation_win_susp_system_user_anomaly.yml",
+   "Error": "Invalid modifier i"
+  },
+  {
+   "Path": "hayabusa/sigma/sysmon/process_creation/proc_creation_win_susp_system_user_anomaly.yml",
    "Error": "Invalid modifier i"
   },
   {

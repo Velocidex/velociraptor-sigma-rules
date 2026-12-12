@@ -7,6 +7,13 @@ Preamble: |
   description: |
     This artifact replays a previously captured test set into the rules.
 
+  required_permissions:
+  - SERVER_ADMIN
+  - MACHINE_STATE
+  - EXECVE
+  - FILESYSTEM_READ
+  - FILESYSTEM_WRITE
+
   type: CLIENT
   parameters:
    - name: JSONDump

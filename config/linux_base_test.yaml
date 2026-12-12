@@ -13,7 +13,12 @@ Preamble: |
 
   # Uses the query() plugin
   implied_permissions:
-    - IMPERSONATION
+  - IMPERSONATION
+  - SERVER_ADMIN
+  - MACHINE_STATE
+  - EXECVE
+  - FILESYSTEM_READ
+  - FILESYSTEM_WRITE
 
   parameters:
     - name: ROOT

@@ -40,6 +40,13 @@ Preamble: |
 
     This artifact was built on {{ .Time }}
 
+  required_permissions:
+  - SERVER_ADMIN
+  - MACHINE_STATE
+  - EXECVE
+  - FILESYSTEM_READ
+  - FILESYSTEM_WRITE
+
   type: CLIENT
 
   precondition:

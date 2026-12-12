@@ -29,6 +29,13 @@ Preamble: |
 
   type: CLIENT
 
+  required_permissions:
+  - SERVER_ADMIN
+  - MACHINE_STATE
+  - EXECVE
+  - FILESYSTEM_READ
+  - FILESYSTEM_WRITE
+
   parameters:
     - name: ROOT
       description: The Event Log Directory we use to read all logs
@@ -172,7 +179,7 @@ FieldMappings:
   # The Event field is selected when no selection is present. It is
   # the JSON encoding of the entire event.
   Event: x=>str(str=x.Data)
-
+  Attributes: "x=>x.EventData.Attributes"
   AccessList: "x=>x.EventData.AccessList"
   AccessMask: "x=>x.EventData.AccessMask"
   AccessReason: "x=>x.EventData.AccessReason"
@@ -203,6 +210,8 @@ FieldMappings:
   CategoryId: "x=>x.EventData.CategoryId"
   CategoryName: "x=>x.EventData.`Category Name`"
   CertThumbprint: "x=>x.EventData.CertThumbprint"
+  CertIssuerName: "x=>x.EventData.CertIssuerName"
+  CertSerialNumber: "x=>x.EventData.CertSerialNumber"
   Channel: "x=>x.System.Channel"
   ClassName: "x=>x.EventData.ClassName"
   ClientAddress: "x=>x.EventData.ClientAddress"
@@ -339,6 +348,7 @@ FieldMappings:
   OldTargetUserName: "x=>x.EventData.OldTargetUserName"
   OldUacValue: "x=>x.EventData.OldUacValue"
   OldValue: "x=>x.EventData.OldValue"
+  Old_Value: "x=>x.EventData.Old_Value"
   Operation: "x=>x.EventData.Operation"
   OperationType: "x=>x.EventData.OperationType"
   Origin: "x=>x.EventData.Origin"
@@ -1317,7 +1327,7 @@ QueryTemplate: |
           dict(System=System - SystemMask,
                EventData=X.EventData || X.UserData,
                Message=X.Message) AS _Event,
-          X._Match || X._Correlations AS _Match, *
+          if(condition=X._Match.search_results, then=X._Match, else=X._Correlations) AS _Match, *
     FROM sigma(
       rules=split(string=SigmaRules, sep="\n---+\r?\n"),
       log_sources= LogSources, debug=Debug,

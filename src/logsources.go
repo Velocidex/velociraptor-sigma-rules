@@ -434,6 +434,7 @@ var valid_modifiers = map[string]bool{
 	"base64offset": true,
 	"windash":      true,
 	"wide":         true,
+	"expand":       true,
 }
 
 func (self *CompilerContext) check_modifiers(

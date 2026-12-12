@@ -90,7 +90,8 @@ serve:
 
 ./tests/velociraptor:
 	echo "Downloading the Velociraptor binary"
-	curl -o ./tests/velociraptor -L https://github.com/Velocidex/velociraptor/releases/download/v0.75/velociraptor-v0.75.5-linux-amd64-musl
+	curl -o ./tests/velociraptor.gz -L https://github.com/Velocidex/velociraptor/releases/download/v0.77.4/velociraptor-v0.77.4-linux-amd64-musl.gz
+	gunzip ./tests/velociraptor.gz
 	chmod +x ./tests/velociraptor
 
 
